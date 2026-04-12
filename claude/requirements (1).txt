@@ -1,0 +1,32 @@
+# Video → PDF Pipeline — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Core vision & numerics
+opencv-python-headless>=4.8.0
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Data & visualisation
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Image processing
+Pillow>=10.0.0
+scikit-image>=0.21.0
+
+# PDF generation
+reportlab>=4.0.0
+
+# Progress bars in notebooks
+tqdm>=4.66.0
+
+# Convenience wrappers
+imutils>=0.5.4
+
+# Line Segment Detector — use the actively maintained fork
+pylsd-nova>=0.0.4
+
+# Jupyter
+notebook>=7.0.0
+ipywidgets>=8.0.0
